@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= title %> - MyWebsite</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <%- include('partials/navbar') %>
+
+    <main class="container">
+      <section class="content">
+        <h1>Contact Us</h1>
+        <p class="intro-text">
+          We'd love to hear from you! Get in touch with us using the form below.
+        </p>
+
+        <div class="contact-container">
+          <div class="contact-form-section">
+            <h2>Send us a Message</h2>
+            <form class="contact-form" action="#" method="POST">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" />
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" required />
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-submit">Send Message</button>
+            </form>
+          </div>
+
+          <div class="contact-info-section">
+            <h2>Get in Touch</h2>
+
+            <div class="contact-info-box">
+              <h3>📍 Address</h3>
+              <p>
+                123 Business Street<br />
+                Suite 100<br />
+                City, State 12345
+              </p>
+            </div>
+
+            <div class="contact-info-box">
+              <h3>📞 Phone</h3>
+              <p>
+                <a href="tel:+1-555-123-4567">(555) 123-4567</a>
+              </p>
+            </div>
+
+            <div class="contact-info-box">
+              <h3>📧 Email</h3>
+              <p>
+                <a href="mailto:info@mywebsite.com">info@mywebsite.com</a>
+              </p>
+            </div>
+
+            <div class="contact-info-box">
+              <h3>🕐 Working Hours</h3>
+              <p>
+                Monday - Friday<br />
+                9:00 AM - 5:00 PM<br />
+                (Your local time)
+              </p>
+            </div>
+
+            <div class="contact-info-box">
+              <h3>Follow Us</h3>
+              <p>
+                <a href="#" class="social-link">Facebook</a> |
+                <a href="#" class="social-link">Twitter</a> |
+                <a href="#" class="social-link">LinkedIn</a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <section class="faq-section">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-item">
+            <h3>What is your typical response time?</h3>
+            <p>
+              We aim to respond to all inquiries within 24 business hours during
+              our working hours.
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>Do you offer phone support?</h3>
+            <p>
+              Yes, we offer phone support during our working hours
+              (Monday-Friday, 9 AM - 5 PM).
+            </p>
+          </div>
+          <div class="faq-item">
+            <h3>Can I schedule a consultation?</h3>
+            <p>
+              Absolutely! Please fill out the contact form and mention your
+              preferred time for a consultation.
+            </p>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <%- include('partials/footer') %>
+  </body>
+</html>

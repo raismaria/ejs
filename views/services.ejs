@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= title %> - MyWebsite</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <%- include('partials/navbar') %>
+
+    <main class="container">
+      <section class="content">
+        <h1>Our Services</h1>
+        <p class="intro-text">
+          Discover the comprehensive range of services we offer to our clients.
+        </p>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">💼</div>
+            <h3>Business Consulting</h3>
+            <p>
+              Our expert consultants help businesses develop strategic plans and
+              solutions to achieve their goals and maximize profitability.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">🚀</div>
+            <h3>Digital Marketing</h3>
+            <p>
+              We provide comprehensive digital marketing strategies including
+              SEO, social media, and content marketing to boost your online
+              presence.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">💻</div>
+            <h3>Web Development</h3>
+            <p>
+              Our development team creates modern, responsive websites and web
+              applications tailored to your business needs.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">📊</div>
+            <h3>Data Analytics</h3>
+            <p>
+              Transform your data into actionable insights with our advanced
+              analytics solutions and business intelligence tools.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">🔒</div>
+            <h3>Cybersecurity</h3>
+            <p>
+              Protect your business with our comprehensive cybersecurity
+              services, including threat assessment and risk management.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">🎓</div>
+            <h3>Training & Support</h3>
+            <p>
+              We offer training programs and ongoing support to help your team
+              stay updated with the latest industry trends and technologies.
+            </p>
+          </div>
+        </div>
+
+        <section class="service-details">
+          <h2>Why Choose Our Services?</h2>
+          <ul class="benefits-list">
+            <li>Experienced and certified professionals</li>
+            <li>Customized solutions for your specific needs</li>
+            <li>Competitive pricing</li>
+            <li>Fast and reliable support during business hours</li>
+            <li>Proven track record of success</li>
+          </ul>
+        </section>
+      </section>
+    </main>
+
+    <%- include('partials/footer') %>
+  </body>
+</html>

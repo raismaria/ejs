@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= title %> - MyWebsite</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <%- include('partials/navbar') %>
+
+    <main class="container">
+      <section class="content">
+        <h1>Welcome to MyWebsite</h1>
+        <p class="intro-text">
+          Discover our professional services and solutions tailored to your
+          needs.
+        </p>
+
+        <div class="home-cards">
+          <div class="card">
+            <h2>Our Services</h2>
+            <p>
+              We offer comprehensive professional services designed to help your
+              business grow and succeed. Explore our full range of expertise and
+              solutions.
+            </p>
+            <a href="/services" class="btn">View Services</a>
+          </div>
+
+          <div class="card">
+            <h2>Get in Touch</h2>
+            <p>
+              Have questions or interested in working with us? We'd love to hear
+              from you. Reach out anytime during our business hours.
+            </p>
+            <a href="/contact" class="btn">Contact Us</a>
+          </div>
+
+          <div class="card">
+            <h2>Business Hours</h2>
+            <p>
+              We're available Monday through Friday, from 9:00 AM to 5:00 PM.
+              Plan your visit or call us during these convenient hours.
+            </p>
+          </div>
+        </div>
+
+        <section class="about-section">
+          <h2>About Us</h2>
+          <p>
+            Our company is dedicated to delivering exceptional value and
+            outstanding service to every client. With years of industry
+            expertise, we pride ourselves on understanding your unique needs and
+            providing customized solutions that drive real results.
+          </p>
+        </section>
+      </section>
+    </main>
+
+    <%- include('partials/footer') %>
+  </body>
+</html>

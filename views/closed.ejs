@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Website Closed - MyWebsite</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body class="closed-page">
+    <!-- Closed page does not include navigation bar -->
+
+    <main class="container">
+      <section class="closed-content">
+        <div class="closed-box">
+          <div class="closed-icon">🔒</div>
+          <h1>Website Closed</h1>
+          <p class="closed-message">
+            Our website is only available during working hours.
+          </p>
+
+          <div class="working-hours-info">
+            <h2>Working Hours</h2>
+            <p><strong>Monday - Friday</strong></p>
+            <p><strong>9:00 AM - 5:00 PM</strong></p>
+          </div>
+
+          <p class="closed-subtext">
+            Please visit us again during our working hours. If you need to reach
+            us urgently, please send an email to
+            <a href="mailto:info@mywebsite.com">info@mywebsite.com</a>
+          </p>
+
+          <p class="current-time">
+            Current time: <%= currentDay %>, <%= currentTime %>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <%- include('partials/footer') %>
+  </body>
+</html>
